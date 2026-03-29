@@ -11,8 +11,8 @@ Login Success
 #case2
 Login Fail
     Open Login Page
-    Login With Credentials    test@gmail.com    wrongpass
-    Wait For Elements State    text=Invalid login    
+    Login With Credentials    admin1@gmail.com    wrongpass
+    Wait For Elements State    text=Invalid login credentials    
 
 #case3
 Admin Login
@@ -24,10 +24,14 @@ Admin Login
 Staff Login
     Open Login Page
     Login With Credentials    game@gmail.com    game123
-     Wait For Elements State    text=Dashboard    visible  
+     Wait For Elements State    text=POS   visible  
 
 Staff Cannot Access Dashboard
     Open Login Page
     Login With Credentials    game@gmail.com    game123
+    Wait For Elements State    text=POS    visible  
     Go To    http://localhost:3000/dashboard
-     Wait For Elements State    text=POS   visible  
+    Wait For Elements State    text=POS    visible    timeout=10s
+    ${url}=    Get Url
+    Should Be Equal    ${url}    http://localhost:3000/pos
+    

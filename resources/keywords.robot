@@ -3,7 +3,7 @@ Library    Browser
 
 *** Keywords ***
 Open Login Page
-    New Browser    chromium
+    New Browser    chromium   
     New Context
     New Page    http://localhost:3000/login
 

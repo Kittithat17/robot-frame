@@ -1,243 +1,233 @@
-{"level":30,"time":"2026-03-23T15:20:10.910Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Listening on 127.0.0.1:56204"}
-{"level":30,"time":"2026-03-23T15:20:11.970Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newBrowser"}
-{"level":30,"time":"2026-03-23T15:20:13.115Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Adding browser to stack: chromium, version: 145.0.7632.6"}
-{"level":30,"time":"2026-03-23T15:20:13.116Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Adding 0 contexts to browser"}
-{"level":30,"time":"2026-03-23T15:20:13.116Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newBrowser"}
-{"level":30,"time":"2026-03-23T15:20:13.124Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newContext"}
-{"level":30,"time":"2026-03-23T15:20:13.124Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
-{"level":30,"time":"2026-03-23T15:20:13.124Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@67073d791f26b3e7ebeaa2c7fb216fae\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=e340026d-58b7-447d-8c3c-9054e5e0dc42\"}"}
-{"level":30,"time":"2026-03-23T15:20:13.124Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Trace file: "}
-{"level":30,"time":"2026-03-23T15:20:13.137Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Setting default timeout for context context=e23b1a99-2543-43b4-b0f6-32739b975a5e to 10000"}
-{"level":30,"time":"2026-03-23T15:20:13.137Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=e23b1a99-2543-43b4-b0f6-32739b975a5e"}
-{"level":30,"time":"2026-03-23T15:20:13.137Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newContext"}
-{"level":30,"time":"2026-03-23T15:20:13.143Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newPage"}
-{"level":30,"time":"2026-03-23T15:20:13.144Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@67073d791f26b3e7ebeaa2c7fb216fae\"},\"headless\":true,\"_contextStack\":[{\"id\":\"context=e23b1a99-2543-43b4-b0f6-32739b975a5e\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@b840e791bcd60393b851dbdf3ffd06ee\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=e340026d-58b7-447d-8c3c-9054e5e0dc42\"}"}
-{"level":30,"time":"2026-03-23T15:20:13.525Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Video path: undefined"}
-{"level":30,"time":"2026-03-23T15:20:13.525Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
-{"level":30,"time":"2026-03-23T15:20:14.008Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newPage"}
-{"level":30,"time":"2026-03-23T15:20:14.021Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:14.023Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"email\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:14.240Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:14.244Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:14.244Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"password\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:14.336Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:14.345Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method click"}
-{"level":30,"time":"2026-03-23T15:20:14.345Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"login-btn\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:14.410Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method click"}
-{"level":30,"time":"2026-03-23T15:20:14.413Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2026-03-23T15:20:14.414Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with text=Dashboard in page."}
-{"level":30,"time":"2026-03-23T15:20:15.770Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2026-03-23T15:20:15.787Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:15.989Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:15.993Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:15.995Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:15.997Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:15.999Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:16.003Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:16.005Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:16.008Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=e23b1a99-2543-43b4-b0f6-32739b975a5e"}
-{"level":30,"time":"2026-03-23T15:20:16.008Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changing current active page: page=25a15e80-3d6a-4522-b532-202d69786ee5"}
-{"level":30,"time":"2026-03-23T15:20:16.008Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
-{"level":30,"time":"2026-03-23T15:20:16.011Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeContext"}
-{"level":30,"time":"2026-03-23T15:20:16.022Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Removed page=41fc2e62-b398-495e-b925-51e1f7f64ff0 from context=e23b1a99-2543-43b4-b0f6-32739b975a5e page stack"}
-{"level":30,"time":"2026-03-23T15:20:16.024Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeContext"}
-{"level":30,"time":"2026-03-23T15:20:16.028Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:16.028Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:16.032Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method switchBrowser"}
-{"level":30,"time":"2026-03-23T15:20:16.033Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method switchBrowser"}
-{"level":30,"time":"2026-03-23T15:20:16.039Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newContext"}
-{"level":30,"time":"2026-03-23T15:20:16.039Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
-{"level":30,"time":"2026-03-23T15:20:16.039Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@67073d791f26b3e7ebeaa2c7fb216fae\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=e340026d-58b7-447d-8c3c-9054e5e0dc42\"}"}
-{"level":30,"time":"2026-03-23T15:20:16.039Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Trace file: "}
-{"level":30,"time":"2026-03-23T15:20:16.043Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Setting default timeout for context context=ce038059-a92c-438a-8db4-fe4592699213 to 10000"}
-{"level":30,"time":"2026-03-23T15:20:16.043Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=ce038059-a92c-438a-8db4-fe4592699213"}
-{"level":30,"time":"2026-03-23T15:20:16.043Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newContext"}
-{"level":30,"time":"2026-03-23T15:20:16.048Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newPage"}
-{"level":30,"time":"2026-03-23T15:20:16.048Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@67073d791f26b3e7ebeaa2c7fb216fae\"},\"headless\":true,\"_contextStack\":[{\"id\":\"context=ce038059-a92c-438a-8db4-fe4592699213\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@2fd007dc92f774e097a60376919de9f8\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=e340026d-58b7-447d-8c3c-9054e5e0dc42\"}"}
-{"level":30,"time":"2026-03-23T15:20:16.146Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Video path: undefined"}
-{"level":30,"time":"2026-03-23T15:20:16.146Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
-{"level":30,"time":"2026-03-23T15:20:16.508Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newPage"}
-{"level":30,"time":"2026-03-23T15:20:16.516Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:16.516Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"email\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:16.610Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:16.615Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:16.616Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"password\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:16.703Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:16.707Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method click"}
-{"level":30,"time":"2026-03-23T15:20:16.707Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"login-btn\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:16.750Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method click"}
-{"level":30,"time":"2026-03-23T15:20:16.758Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2026-03-23T15:20:16.759Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with text=Invalid login in page."}
-{"level":30,"time":"2026-03-23T15:20:26.760Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-29T11:47:52.650Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Listening on 127.0.0.1:62010"}
+{"level":30,"time":"2026-03-29T11:47:53.760Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-03-29T11:47:54.300Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Adding browser to stack: chromium, version: 145.0.7632.6"}
+{"level":30,"time":"2026-03-29T11:47:54.300Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-03-29T11:47:54.301Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-03-29T11:47:54.307Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-03-29T11:47:54.307Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-03-29T11:47:54.307Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cde58a6100545d7b660cf2e437362736\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=9ef208fa-db94-479b-bb97-981419b40eab\"}"}
+{"level":30,"time":"2026-03-29T11:47:54.307Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Trace file: "}
+{"level":30,"time":"2026-03-29T11:47:54.315Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Setting default timeout for context context=428448b4-1a90-4005-8024-c510a0459884 to 10000"}
+{"level":30,"time":"2026-03-29T11:47:54.315Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=428448b4-1a90-4005-8024-c510a0459884"}
+{"level":30,"time":"2026-03-29T11:47:54.315Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newContext"}
+{"level":30,"time":"2026-03-29T11:47:54.318Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-29T11:47:54.318Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cde58a6100545d7b660cf2e437362736\"},\"headless\":true,\"_contextStack\":[{\"id\":\"context=428448b4-1a90-4005-8024-c510a0459884\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@3ad35baa379e99829acda8dccee7d1a6\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=9ef208fa-db94-479b-bb97-981419b40eab\"}"}
+{"level":30,"time":"2026-03-29T11:47:54.379Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-29T11:47:54.380Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
+{"level":30,"time":"2026-03-29T11:47:54.727Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-29T11:47:54.740Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-29T11:47:54.740Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"email\"] in page."}
+{"level":30,"time":"2026-03-29T11:47:54.857Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-29T11:47:54.863Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-29T11:47:54.863Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"password\"] in page."}
+{"level":30,"time":"2026-03-29T11:47:54.914Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-29T11:47:54.916Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-29T11:47:54.917Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"login-btn\"] in page."}
+{"level":30,"time":"2026-03-29T11:47:54.951Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method click"}
+{"level":30,"time":"2026-03-29T11:47:54.953Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-29T11:47:54.953Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with text=Dashboard in page."}
+{"level":30,"time":"2026-03-29T11:47:56.776Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-29T11:47:56.782Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:47:56.918Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:47:56.920Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:47:56.922Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:47:56.923Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:47:56.923Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:47:56.925Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:47:56.926Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:47:56.927Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=428448b4-1a90-4005-8024-c510a0459884"}
+{"level":30,"time":"2026-03-29T11:47:56.927Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changing current active page: page=1da58373-b176-4510-955b-1ec8fe98d08c"}
+{"level":30,"time":"2026-03-29T11:47:56.927Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
+{"level":30,"time":"2026-03-29T11:47:56.928Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-29T11:47:56.931Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Removed page=951e7401-5704-4076-94e7-16f95a6d8fbd from context=428448b4-1a90-4005-8024-c510a0459884 page stack"}
+{"level":30,"time":"2026-03-29T11:47:56.936Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-29T11:47:56.938Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:47:56.938Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:47:56.940Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method switchBrowser"}
+{"level":30,"time":"2026-03-29T11:47:56.940Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method switchBrowser"}
+{"level":30,"time":"2026-03-29T11:47:56.942Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-03-29T11:47:56.942Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-03-29T11:47:56.942Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cde58a6100545d7b660cf2e437362736\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=9ef208fa-db94-479b-bb97-981419b40eab\"}"}
+{"level":30,"time":"2026-03-29T11:47:56.942Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Trace file: "}
+{"level":30,"time":"2026-03-29T11:47:56.945Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Setting default timeout for context context=9cc5dc7b-5855-467a-83fd-22afc297d656 to 10000"}
+{"level":30,"time":"2026-03-29T11:47:56.945Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=9cc5dc7b-5855-467a-83fd-22afc297d656"}
+{"level":30,"time":"2026-03-29T11:47:56.945Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newContext"}
+{"level":30,"time":"2026-03-29T11:47:56.947Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-29T11:47:56.947Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cde58a6100545d7b660cf2e437362736\"},\"headless\":true,\"_contextStack\":[{\"id\":\"context=9cc5dc7b-5855-467a-83fd-22afc297d656\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@b08b174b1909d25837e0cad7f9b306a5\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=9ef208fa-db94-479b-bb97-981419b40eab\"}"}
+{"level":30,"time":"2026-03-29T11:47:57.420Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-29T11:47:57.420Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
+{"level":30,"time":"2026-03-29T11:47:57.609Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-29T11:47:57.614Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-29T11:47:57.614Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"email\"] in page."}
+{"level":30,"time":"2026-03-29T11:47:57.675Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-29T11:47:57.677Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-29T11:47:57.677Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"password\"] in page."}
+{"level":30,"time":"2026-03-29T11:47:57.736Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-29T11:47:57.738Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-29T11:47:57.738Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"login-btn\"] in page."}
+{"level":30,"time":"2026-03-29T11:47:57.765Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method click"}
+{"level":30,"time":"2026-03-29T11:47:57.767Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-29T11:47:57.767Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with text=Invalid login credentials in page."}
+{"level":30,"time":"2026-03-29T11:48:07.767Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Error of node method  waitForElementState"}
 ================= Original suppressed error =================
 locator.waitFor: Timeout 10000ms exceeded.
 Call log:
-[2m  - waiting for locator('text=Invalid login') to be visible[22m
+[2m  - waiting for locator('text=Invalid login credentials') to be visible[22m
 
     at waitForElementState (/Users/raisin/Desktop/robot-test/venv/lib/python3.13/site-packages/Browser/wrapper/index.js:11750:19)
     at async PlaywrightServer.waitForElementsState (/Users/raisin/Desktop/robot-test/venv/lib/python3.13/site-packages/Browser/wrapper/index.js:13690:28) {
   name: 'TimeoutError'
 }
 =============================================================
-{"level":30,"time":"2026-03-23T15:20:26.772Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method takeScreenshot"}
-{"level":30,"time":"2026-03-23T15:20:26.772Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","Take screenshot with options: ":{"path":"/Users/raisin/Desktop/robot-test/browser/screenshot/fail-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
-{"level":30,"time":"2026-03-23T15:20:26.839Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method takeScreenshot"}
-{"level":30,"time":"2026-03-23T15:20:26.858Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:26.859Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:26.861Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:26.862Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:26.865Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:26.866Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:26.870Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:26.871Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:26.874Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=ce038059-a92c-438a-8db4-fe4592699213"}
-{"level":30,"time":"2026-03-23T15:20:26.874Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changing current active page: page=39b5a967-67b1-4e4d-8a3a-3df37551e4e5"}
-{"level":30,"time":"2026-03-23T15:20:26.874Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
-{"level":30,"time":"2026-03-23T15:20:26.875Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeContext"}
-{"level":30,"time":"2026-03-23T15:20:26.879Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Removed page=e12103b3-9cf2-4cb7-9c6a-a67970a74fdb from context=ce038059-a92c-438a-8db4-fe4592699213 page stack"}
-{"level":30,"time":"2026-03-23T15:20:26.881Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeContext"}
-{"level":30,"time":"2026-03-23T15:20:26.885Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:26.885Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:26.890Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method switchBrowser"}
-{"level":30,"time":"2026-03-23T15:20:26.890Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method switchBrowser"}
-{"level":30,"time":"2026-03-23T15:20:26.895Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newContext"}
-{"level":30,"time":"2026-03-23T15:20:26.895Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
-{"level":30,"time":"2026-03-23T15:20:26.895Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@67073d791f26b3e7ebeaa2c7fb216fae\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=e340026d-58b7-447d-8c3c-9054e5e0dc42\"}"}
-{"level":30,"time":"2026-03-23T15:20:26.895Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Trace file: "}
-{"level":30,"time":"2026-03-23T15:20:26.898Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Setting default timeout for context context=ceac765f-6eec-48af-9985-844fa478db1f to 10000"}
-{"level":30,"time":"2026-03-23T15:20:26.898Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=ceac765f-6eec-48af-9985-844fa478db1f"}
-{"level":30,"time":"2026-03-23T15:20:26.898Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newContext"}
-{"level":30,"time":"2026-03-23T15:20:26.902Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newPage"}
-{"level":30,"time":"2026-03-23T15:20:26.902Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@67073d791f26b3e7ebeaa2c7fb216fae\"},\"headless\":true,\"_contextStack\":[{\"id\":\"context=ceac765f-6eec-48af-9985-844fa478db1f\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@4b37cc1d66c3f03c73b961ed8e8c45e0\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=e340026d-58b7-447d-8c3c-9054e5e0dc42\"}"}
-{"level":30,"time":"2026-03-23T15:20:27.007Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Video path: undefined"}
-{"level":30,"time":"2026-03-23T15:20:27.007Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
-{"level":30,"time":"2026-03-23T15:20:27.388Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newPage"}
-{"level":30,"time":"2026-03-23T15:20:27.392Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:27.393Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"email\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:27.468Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:27.472Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"password\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:27.472Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:27.543Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:27.546Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method click"}
-{"level":30,"time":"2026-03-23T15:20:27.546Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"login-btn\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:27.578Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method click"}
-{"level":30,"time":"2026-03-23T15:20:27.581Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2026-03-23T15:20:27.581Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with text=Dashboard in page."}
-{"level":30,"time":"2026-03-23T15:20:28.884Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2026-03-23T15:20:28.889Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:28.890Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:28.892Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:28.894Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:28.897Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:28.898Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:28.901Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:28.902Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:28.905Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=ceac765f-6eec-48af-9985-844fa478db1f"}
-{"level":30,"time":"2026-03-23T15:20:28.906Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changing current active page: page=3e5eef34-521d-43ec-8179-712141a86232"}
-{"level":30,"time":"2026-03-23T15:20:28.906Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
-{"level":30,"time":"2026-03-23T15:20:28.908Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeContext"}
-{"level":30,"time":"2026-03-23T15:20:28.911Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Removed page=63c6ccab-b208-483d-8b36-942217c91bec from context=ceac765f-6eec-48af-9985-844fa478db1f page stack"}
-{"level":30,"time":"2026-03-23T15:20:28.912Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeContext"}
-{"level":30,"time":"2026-03-23T15:20:28.916Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:28.916Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:28.921Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method switchBrowser"}
-{"level":30,"time":"2026-03-23T15:20:28.921Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method switchBrowser"}
-{"level":30,"time":"2026-03-23T15:20:28.924Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newContext"}
-{"level":30,"time":"2026-03-23T15:20:28.924Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
-{"level":30,"time":"2026-03-23T15:20:28.924Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@67073d791f26b3e7ebeaa2c7fb216fae\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=e340026d-58b7-447d-8c3c-9054e5e0dc42\"}"}
-{"level":30,"time":"2026-03-23T15:20:28.924Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Trace file: "}
-{"level":30,"time":"2026-03-23T15:20:28.927Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Setting default timeout for context context=e948e957-1c23-4834-8487-50c0fb2860bf to 10000"}
-{"level":30,"time":"2026-03-23T15:20:28.927Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=e948e957-1c23-4834-8487-50c0fb2860bf"}
-{"level":30,"time":"2026-03-23T15:20:28.927Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newContext"}
-{"level":30,"time":"2026-03-23T15:20:28.931Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newPage"}
-{"level":30,"time":"2026-03-23T15:20:28.931Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@67073d791f26b3e7ebeaa2c7fb216fae\"},\"headless\":true,\"_contextStack\":[{\"id\":\"context=e948e957-1c23-4834-8487-50c0fb2860bf\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@20a83ea315f5a51e340ac5cee61ca53c\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=e340026d-58b7-447d-8c3c-9054e5e0dc42\"}"}
-{"level":30,"time":"2026-03-23T15:20:28.987Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Video path: undefined"}
-{"level":30,"time":"2026-03-23T15:20:28.987Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
-{"level":30,"time":"2026-03-23T15:20:29.280Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newPage"}
-{"level":30,"time":"2026-03-23T15:20:29.288Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:29.288Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"email\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:29.383Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:29.388Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:29.388Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"password\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:29.457Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:29.461Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method click"}
-{"level":30,"time":"2026-03-23T15:20:29.461Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"login-btn\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:29.495Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method click"}
-{"level":30,"time":"2026-03-23T15:20:29.498Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2026-03-23T15:20:29.498Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with text=Dashboard in page."}
-{"level":30,"time":"2026-03-23T15:20:30.825Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2026-03-23T15:20:30.835Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:30.839Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:30.842Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:30.844Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:30.846Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:30.847Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:30.850Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:30.851Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:30.853Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=e948e957-1c23-4834-8487-50c0fb2860bf"}
-{"level":30,"time":"2026-03-23T15:20:30.853Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changing current active page: page=f81d0541-7025-483d-8d78-e806de888825"}
-{"level":30,"time":"2026-03-23T15:20:30.853Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
-{"level":30,"time":"2026-03-23T15:20:30.854Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeContext"}
-{"level":30,"time":"2026-03-23T15:20:30.858Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Removed page=1d2f96d7-e90e-48ff-bc1e-6d6b6a973157 from context=e948e957-1c23-4834-8487-50c0fb2860bf page stack"}
-{"level":30,"time":"2026-03-23T15:20:30.859Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeContext"}
-{"level":30,"time":"2026-03-23T15:20:30.861Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:30.862Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:30.865Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method switchBrowser"}
-{"level":30,"time":"2026-03-23T15:20:30.865Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method switchBrowser"}
-{"level":30,"time":"2026-03-23T15:20:30.885Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newContext"}
-{"level":30,"time":"2026-03-23T15:20:30.885Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
-{"level":30,"time":"2026-03-23T15:20:30.885Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@67073d791f26b3e7ebeaa2c7fb216fae\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=e340026d-58b7-447d-8c3c-9054e5e0dc42\"}"}
-{"level":30,"time":"2026-03-23T15:20:30.886Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Trace file: "}
-{"level":30,"time":"2026-03-23T15:20:30.918Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Setting default timeout for context context=35e42005-6ab8-4653-aa64-c3ad41a2378b to 10000"}
-{"level":30,"time":"2026-03-23T15:20:30.918Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=35e42005-6ab8-4653-aa64-c3ad41a2378b"}
-{"level":30,"time":"2026-03-23T15:20:30.918Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newContext"}
-{"level":30,"time":"2026-03-23T15:20:30.925Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newPage"}
-{"level":30,"time":"2026-03-23T15:20:30.925Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@67073d791f26b3e7ebeaa2c7fb216fae\"},\"headless\":true,\"_contextStack\":[{\"id\":\"context=35e42005-6ab8-4653-aa64-c3ad41a2378b\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@9f8a41f5a1f608637a2813a6e4ba8f64\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=e340026d-58b7-447d-8c3c-9054e5e0dc42\"}"}
-{"level":30,"time":"2026-03-23T15:20:30.982Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Video path: undefined"}
-{"level":30,"time":"2026-03-23T15:20:30.982Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
-{"level":30,"time":"2026-03-23T15:20:31.307Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newPage"}
-{"level":30,"time":"2026-03-23T15:20:31.313Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:31.313Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"email\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:31.402Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:31.407Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:31.407Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"password\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:31.478Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
-{"level":30,"time":"2026-03-23T15:20:31.481Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method click"}
-{"level":30,"time":"2026-03-23T15:20:31.481Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"login-btn\"] in page."}
-{"level":30,"time":"2026-03-23T15:20:31.529Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method click"}
-{"level":30,"time":"2026-03-23T15:20:31.532Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method goTo"}
-{"level":30,"time":"2026-03-23T15:20:31.674Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method goTo"}
-{"level":30,"time":"2026-03-23T15:20:31.678Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2026-03-23T15:20:31.678Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with text=POS in page."}
-{"level":30,"time":"2026-03-23T15:20:41.679Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Error of node method  waitForElementState"}
-================= Original suppressed error =================
-locator.waitFor: Timeout 10000ms exceeded.
-Call log:
-[2m  - waiting for locator('text=POS') to be visible[22m
-
-    at waitForElementState (/Users/raisin/Desktop/robot-test/venv/lib/python3.13/site-packages/Browser/wrapper/index.js:11750:19)
-    at async PlaywrightServer.waitForElementsState (/Users/raisin/Desktop/robot-test/venv/lib/python3.13/site-packages/Browser/wrapper/index.js:13690:28) {
-  name: 'TimeoutError'
-}
-=============================================================
-{"level":30,"time":"2026-03-23T15:20:41.688Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method takeScreenshot"}
-{"level":30,"time":"2026-03-23T15:20:41.688Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","Take screenshot with options: ":{"path":"/Users/raisin/Desktop/robot-test/browser/screenshot/fail-screenshot-2.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
-{"level":30,"time":"2026-03-23T15:20:41.739Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method takeScreenshot"}
-{"level":30,"time":"2026-03-23T15:20:41.748Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:41.749Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:41.751Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:41.753Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:41.755Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:41.757Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:41.759Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:41.761Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:41.764Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=35e42005-6ab8-4653-aa64-c3ad41a2378b"}
-{"level":30,"time":"2026-03-23T15:20:41.764Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changing current active page: page=c84ce019-843f-4c17-8e06-60c1ba9d86ad"}
-{"level":30,"time":"2026-03-23T15:20:41.764Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
-{"level":30,"time":"2026-03-23T15:20:41.766Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeContext"}
-{"level":30,"time":"2026-03-23T15:20:41.770Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Removed page=a6f996c6-2ce7-4b0a-be2d-17c295404ea8 from context=35e42005-6ab8-4653-aa64-c3ad41a2378b page stack"}
-{"level":30,"time":"2026-03-23T15:20:41.771Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeContext"}
-{"level":30,"time":"2026-03-23T15:20:41.777Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:41.777Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-03-23T15:20:41.896Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeAllBrowsers"}
-{"level":30,"time":"2026-03-23T15:20:42.013Z","pid":87424,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeAllBrowsers"}
+{"level":30,"time":"2026-03-29T11:48:07.771Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-29T11:48:07.771Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","Take screenshot with options: ":{"path":"/Users/raisin/Desktop/robot-test/browser/screenshot/fail-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-29T11:48:07.815Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-29T11:48:07.825Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:07.826Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:07.827Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:07.828Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:07.829Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:07.830Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:07.832Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:07.833Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:07.834Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=9cc5dc7b-5855-467a-83fd-22afc297d656"}
+{"level":30,"time":"2026-03-29T11:48:07.834Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changing current active page: page=fa8b909e-de2e-46c4-ade7-e9b4cfb8ef58"}
+{"level":30,"time":"2026-03-29T11:48:07.834Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
+{"level":30,"time":"2026-03-29T11:48:07.835Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-29T11:48:07.836Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Removed page=b8983895-c0d7-475d-9945-cb7c11c83f83 from context=9cc5dc7b-5855-467a-83fd-22afc297d656 page stack"}
+{"level":30,"time":"2026-03-29T11:48:07.838Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-29T11:48:07.839Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:07.839Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:07.841Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method switchBrowser"}
+{"level":30,"time":"2026-03-29T11:48:07.841Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method switchBrowser"}
+{"level":30,"time":"2026-03-29T11:48:07.845Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-03-29T11:48:07.845Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-03-29T11:48:07.845Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cde58a6100545d7b660cf2e437362736\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=9ef208fa-db94-479b-bb97-981419b40eab\"}"}
+{"level":30,"time":"2026-03-29T11:48:07.845Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Trace file: "}
+{"level":30,"time":"2026-03-29T11:48:07.847Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Setting default timeout for context context=c552fdc7-bebe-47e5-8cc3-17bf581a1506 to 10000"}
+{"level":30,"time":"2026-03-29T11:48:07.848Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=c552fdc7-bebe-47e5-8cc3-17bf581a1506"}
+{"level":30,"time":"2026-03-29T11:48:07.848Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newContext"}
+{"level":30,"time":"2026-03-29T11:48:07.850Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-29T11:48:07.850Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cde58a6100545d7b660cf2e437362736\"},\"headless\":true,\"_contextStack\":[{\"id\":\"context=c552fdc7-bebe-47e5-8cc3-17bf581a1506\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@3a1f531d9012d55336ff60e53928d939\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=9ef208fa-db94-479b-bb97-981419b40eab\"}"}
+{"level":30,"time":"2026-03-29T11:48:07.938Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-29T11:48:07.938Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
+{"level":30,"time":"2026-03-29T11:48:08.150Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-29T11:48:08.152Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:08.153Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"email\"] in page."}
+{"level":30,"time":"2026-03-29T11:48:08.213Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:08.216Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:08.216Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"password\"] in page."}
+{"level":30,"time":"2026-03-29T11:48:08.268Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:08.270Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-29T11:48:08.270Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"login-btn\"] in page."}
+{"level":30,"time":"2026-03-29T11:48:08.298Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method click"}
+{"level":30,"time":"2026-03-29T11:48:08.300Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-29T11:48:08.300Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with text=Dashboard in page."}
+{"level":30,"time":"2026-03-29T11:48:09.116Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-29T11:48:09.138Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:09.146Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:09.152Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:09.156Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:09.159Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:09.171Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:09.174Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:09.177Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:09.178Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=c552fdc7-bebe-47e5-8cc3-17bf581a1506"}
+{"level":30,"time":"2026-03-29T11:48:09.178Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changing current active page: page=3002535d-0eeb-4090-bf91-f7a959ac77ef"}
+{"level":30,"time":"2026-03-29T11:48:09.178Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
+{"level":30,"time":"2026-03-29T11:48:09.180Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-29T11:48:09.182Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Removed page=48841eb1-7102-41ae-94a2-cd21e589d64a from context=c552fdc7-bebe-47e5-8cc3-17bf581a1506 page stack"}
+{"level":30,"time":"2026-03-29T11:48:09.183Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-29T11:48:09.185Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:09.185Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:09.187Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method switchBrowser"}
+{"level":30,"time":"2026-03-29T11:48:09.187Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method switchBrowser"}
+{"level":30,"time":"2026-03-29T11:48:09.190Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-03-29T11:48:09.190Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-03-29T11:48:09.190Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cde58a6100545d7b660cf2e437362736\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=9ef208fa-db94-479b-bb97-981419b40eab\"}"}
+{"level":30,"time":"2026-03-29T11:48:09.190Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Trace file: "}
+{"level":30,"time":"2026-03-29T11:48:09.193Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Setting default timeout for context context=bf380da8-ef8f-404a-bb9f-411f453e7009 to 10000"}
+{"level":30,"time":"2026-03-29T11:48:09.193Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=bf380da8-ef8f-404a-bb9f-411f453e7009"}
+{"level":30,"time":"2026-03-29T11:48:09.193Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newContext"}
+{"level":30,"time":"2026-03-29T11:48:09.196Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-29T11:48:09.196Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cde58a6100545d7b660cf2e437362736\"},\"headless\":true,\"_contextStack\":[{\"id\":\"context=bf380da8-ef8f-404a-bb9f-411f453e7009\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@66d9dbde8cca2c77bd930f3e2de198c3\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=9ef208fa-db94-479b-bb97-981419b40eab\"}"}
+{"level":30,"time":"2026-03-29T11:48:09.231Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-29T11:48:09.232Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
+{"level":30,"time":"2026-03-29T11:48:09.428Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-29T11:48:09.431Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:09.431Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"email\"] in page."}
+{"level":30,"time":"2026-03-29T11:48:09.490Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:09.493Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:09.493Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"password\"] in page."}
+{"level":30,"time":"2026-03-29T11:48:09.540Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:09.542Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"login-btn\"] in page."}
+{"level":30,"time":"2026-03-29T11:48:09.542Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-29T11:48:09.580Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method click"}
+{"level":30,"time":"2026-03-29T11:48:09.582Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-29T11:48:09.582Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with text=POS in page."}
+{"level":30,"time":"2026-03-29T11:48:10.369Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-29T11:48:10.371Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:10.372Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:10.373Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:10.373Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:10.374Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:10.375Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:10.376Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:10.377Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:10.378Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=bf380da8-ef8f-404a-bb9f-411f453e7009"}
+{"level":30,"time":"2026-03-29T11:48:10.378Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changing current active page: page=2acd40d9-de0b-4fb2-a38c-af180ebc624f"}
+{"level":30,"time":"2026-03-29T11:48:10.378Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
+{"level":30,"time":"2026-03-29T11:48:10.379Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-29T11:48:10.380Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Removed page=258f018a-55b1-49a5-a1a6-f95e89d62ce4 from context=bf380da8-ef8f-404a-bb9f-411f453e7009 page stack"}
+{"level":30,"time":"2026-03-29T11:48:10.382Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-29T11:48:10.384Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:10.384Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:10.386Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method switchBrowser"}
+{"level":30,"time":"2026-03-29T11:48:10.386Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method switchBrowser"}
+{"level":30,"time":"2026-03-29T11:48:10.388Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-03-29T11:48:10.388Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-03-29T11:48:10.388Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cde58a6100545d7b660cf2e437362736\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=9ef208fa-db94-479b-bb97-981419b40eab\"}"}
+{"level":30,"time":"2026-03-29T11:48:10.388Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Trace file: "}
+{"level":30,"time":"2026-03-29T11:48:10.390Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Setting default timeout for context context=8b4bb137-cbb1-499c-85e4-156503d08ff1 to 10000"}
+{"level":30,"time":"2026-03-29T11:48:10.390Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=8b4bb137-cbb1-499c-85e4-156503d08ff1"}
+{"level":30,"time":"2026-03-29T11:48:10.390Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newContext"}
+{"level":30,"time":"2026-03-29T11:48:10.393Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-29T11:48:10.393Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@cde58a6100545d7b660cf2e437362736\"},\"headless\":true,\"_contextStack\":[{\"id\":\"context=8b4bb137-cbb1-499c-85e4-156503d08ff1\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@541a4e0df709073b46674ed5dfdaebe1\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=9ef208fa-db94-479b-bb97-981419b40eab\"}"}
+{"level":30,"time":"2026-03-29T11:48:10.428Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-29T11:48:10.428Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
+{"level":30,"time":"2026-03-29T11:48:10.623Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-29T11:48:10.627Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:10.627Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"email\"] in page."}
+{"level":30,"time":"2026-03-29T11:48:10.687Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:10.690Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:10.690Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"password\"] in page."}
+{"level":30,"time":"2026-03-29T11:48:10.737Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-29T11:48:10.740Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-29T11:48:10.740Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with [data-cy=\"login-btn\"] in page."}
+{"level":30,"time":"2026-03-29T11:48:10.781Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method click"}
+{"level":30,"time":"2026-03-29T11:48:10.783Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-29T11:48:10.783Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with text=POS in page."}
+{"level":30,"time":"2026-03-29T11:48:11.571Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-29T11:48:11.573Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method goTo"}
+{"level":30,"time":"2026-03-29T11:48:11.652Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method goTo"}
+{"level":30,"time":"2026-03-29T11:48:11.654Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-29T11:48:11.654Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Strict mode is enabled, find Locator with text=POS in page."}
+{"level":30,"time":"2026-03-29T11:48:11.677Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-29T11:48:11.682Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:11.683Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:11.684Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:11.684Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:11.685Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:11.686Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:11.687Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:11.688Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:11.689Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active context: context=8b4bb137-cbb1-499c-85e4-156503d08ff1"}
+{"level":30,"time":"2026-03-29T11:48:11.689Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changing current active page: page=bee6b660-2fa6-4ff5-a6c2-a53e94e14d39"}
+{"level":30,"time":"2026-03-29T11:48:11.689Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Changed active page"}
+{"level":30,"time":"2026-03-29T11:48:11.689Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-29T11:48:11.693Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Removed page=71da69bf-421d-4ea0-911e-85242c6cfb76 from context=8b4bb137-cbb1-499c-85e4-156503d08ff1 page stack"}
+{"level":30,"time":"2026-03-29T11:48:11.694Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-29T11:48:11.697Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:11.697Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-29T11:48:11.725Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-03-29T11:48:11.742Z","pid":28031,"hostname":"MacBook-Air-khxng-raisin.local","msg":"End of node method closeAllBrowsers"}
