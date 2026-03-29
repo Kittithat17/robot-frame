@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on darwin)" generated="2026-03-23T22:20:09.647144" rpa="false" schemaversion="5">
+<suite id="s1" name="Login" source="/Users/raisin/Desktop/robot-test/tests/login.robot">
+<test id="s1-t1" name="Login Success" line="7">
+<kw name="Open Login Page" owner="keywords">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-03-23T22:20:09.919061" level="INFO">{"browser": "chromium", "headless": true, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/Users/raisin/Desktop/robot-test/browser/traces/temp/cddb1f29-aa2e-4385-b325-ba42a9f37730"}</msg>
+<msg time="2026-03-23T22:20:09.993525" level="INFO">Starting Browser process /Users/raisin/Desktop/robot-test/venv/lib/python3.13/site-packages/Browser/wrapper/index.js using at 127.0.0.1:56204</msg>
+<msg time="2026-03-23T22:20:13.118350" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":true,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/Users/raisin/Desktop/robot-test/browser/traces/temp/cddb1f29-aa2e-4385-b325-ba42a9f37730"}</msg>
+<arg>chromium</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-03-23T22:20:09.918148" elapsed="3.201005"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-03-23T22:20:13.122008" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-03-23T22:20:13.139236" level="INFO">Successfully created context. </msg>
+<msg time="2026-03-23T22:20:13.139356" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-03-23T22:20:13.119935" elapsed="0.019635"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-23T22:20:14.013130" level="INFO">Successfully initialized new page object and opened url: http://localhost:3000/login</msg>
+<arg>http://localhost:3000/login</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-03-23T22:20:13.140649" elapsed="0.872990"/>
+</kw>
+<status status="PASS" start="2026-03-23T22:20:09.917249" elapsed="4.096732"/>
+</kw>
+<kw name="Login With Credentials" owner="keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-23T22:20:14.017969" level="INFO">Fills the text 'admin1@gmail.com' in the given field.</msg>
+<arg>[data-cy="email"]</arg>
+<arg>${email}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:14.017303" elapsed="0.225040"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-23T22:20:14.243255" level="INFO">Fills the text 'admin123' in the given field.</msg>
+<arg>[data-cy="password"]</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:14.242558" elapsed="0.096309"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-23T22:20:14.340899" level="INFO">Clicks the element '[data-cy="login-btn"]'.</msg>
+<arg>[data-cy="login-btn"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:14.339417" elapsed="0.071968"/>
+</kw>
+<arg>admin1@gmail.com</arg>
+<arg>admin123</arg>
+<status status="PASS" start="2026-03-23T22:20:14.016353" elapsed="0.395189"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-23T22:20:15.773592" level="INFO">Waited for Element with selector text=Dashboard at state visible</msg>
+<arg>text=Dashboard</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-23T22:20:14.411773" elapsed="1.362713"/>
+</kw>
+<msg time="2026-03-23T22:20:16.001256" level="INFO">Switching context to context=e23b1a99-2543-43b4-b0f6-32739b975a5e in CURRENT</msg>
+<msg time="2026-03-23T22:20:16.010480" level="INFO">Successfully changed active context: context=e23b1a99-2543-43b4-b0f6-32739b975a5e</msg>
+<msg time="2026-03-23T22:20:16.025384" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2026-03-23T22:20:09.916455" elapsed="5.859446"/>
+</test>
+<test id="s1-t2" name="Login Fail" line="12">
+<kw name="Open Login Page" owner="keywords">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-03-23T22:20:16.031073" level="INFO">Switching browser to browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<msg time="2026-03-23T22:20:16.033790" level="INFO">Successfully changed active browser: browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<msg time="2026-03-23T22:20:16.033919" level="INFO">Reusing existing browser with id: browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<arg>chromium</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-03-23T22:20:16.030326" elapsed="0.003664"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-03-23T22:20:16.036601" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-03-23T22:20:16.044912" level="INFO">Successfully created context. </msg>
+<msg time="2026-03-23T22:20:16.044997" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-03-23T22:20:16.034216" elapsed="0.010865"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-23T22:20:16.511893" level="INFO">Successfully initialized new page object and opened url: http://localhost:3000/login</msg>
+<arg>http://localhost:3000/login</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-03-23T22:20:16.045278" elapsed="0.466815"/>
+</kw>
+<status status="PASS" start="2026-03-23T22:20:16.029735" elapsed="0.482477"/>
+</kw>
+<kw name="Login With Credentials" owner="keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-23T22:20:16.514212" level="INFO">Fills the text 'test@gmail.com' in the given field.</msg>
+<arg>[data-cy="email"]</arg>
+<arg>${email}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:16.513339" elapsed="0.099295"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-23T22:20:16.613873" level="INFO">Fills the text 'wrongpass' in the given field.</msg>
+<arg>[data-cy="password"]</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:16.613117" elapsed="0.091626"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-23T22:20:16.705837" level="INFO">Clicks the element '[data-cy="login-btn"]'.</msg>
+<arg>[data-cy="login-btn"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:16.705284" elapsed="0.047931"/>
+</kw>
+<arg>test@gmail.com</arg>
+<arg>wrongpass</arg>
+<status status="PASS" start="2026-03-23T22:20:16.512472" elapsed="0.240959"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-23T22:20:26.841814" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-1.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-1.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-23T22:20:26.842140" level="INFO">See also file:///Users/raisin/Desktop/robot-test/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-23T22:20:26.843418" level="FAIL">TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('text=Invalid login') to be visible
+</msg>
+<arg>text=Invalid login</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-23T22:20:16.753682" elapsed="10.099913">TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('text=Invalid login') to be visible
+</status>
+</kw>
+<msg time="2026-03-23T22:20:26.867760" level="INFO">Switching context to context=ce038059-a92c-438a-8db4-fe4592699213 in CURRENT</msg>
+<msg time="2026-03-23T22:20:26.875289" level="INFO">Successfully changed active context: context=ce038059-a92c-438a-8db4-fe4592699213</msg>
+<msg time="2026-03-23T22:20:26.882643" level="INFO">Successfully closed Context</msg>
+<status status="FAIL" start="2026-03-23T22:20:16.026389" elapsed="10.828118">TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('text=Invalid login') to be visible
+</status>
+</test>
+<test id="s1-t3" name="Admin Login" line="18">
+<kw name="Open Login Page" owner="keywords">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-03-23T22:20:26.888405" level="INFO">Switching browser to browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<msg time="2026-03-23T22:20:26.890885" level="INFO">Successfully changed active browser: browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<msg time="2026-03-23T22:20:26.891005" level="INFO">Reusing existing browser with id: browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<arg>chromium</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-03-23T22:20:26.887300" elapsed="0.003788"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-03-23T22:20:26.893443" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-03-23T22:20:26.899702" level="INFO">Successfully created context. </msg>
+<msg time="2026-03-23T22:20:26.899808" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-03-23T22:20:26.891372" elapsed="0.008518"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-23T22:20:27.389402" level="INFO">Successfully initialized new page object and opened url: http://localhost:3000/login</msg>
+<arg>http://localhost:3000/login</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-03-23T22:20:26.900065" elapsed="0.489562"/>
+</kw>
+<status status="PASS" start="2026-03-23T22:20:26.886825" elapsed="0.502922"/>
+</kw>
+<kw name="Login With Credentials" owner="keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-23T22:20:27.391314" level="INFO">Fills the text 'admin1@gmail.com' in the given field.</msg>
+<arg>[data-cy="email"]</arg>
+<arg>${email}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:27.390755" elapsed="0.078998"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-23T22:20:27.470834" level="INFO">Fills the text 'admin123' in the given field.</msg>
+<arg>[data-cy="password"]</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:27.470014" elapsed="0.074299"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-23T22:20:27.545227" level="INFO">Clicks the element '[data-cy="login-btn"]'.</msg>
+<arg>[data-cy="login-btn"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:27.544538" elapsed="0.035073"/>
+</kw>
+<arg>admin1@gmail.com</arg>
+<arg>admin123</arg>
+<status status="PASS" start="2026-03-23T22:20:27.390331" elapsed="0.189400"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-23T22:20:28.885474" level="INFO">Waited for Element with selector text=Dashboard at state visible</msg>
+<arg>text=Dashboard</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-23T22:20:27.579911" elapsed="1.305995"/>
+</kw>
+<msg time="2026-03-23T22:20:28.899826" level="INFO">Switching context to context=ceac765f-6eec-48af-9985-844fa478db1f in CURRENT</msg>
+<msg time="2026-03-23T22:20:28.907664" level="INFO">Successfully changed active context: context=ceac765f-6eec-48af-9985-844fa478db1f</msg>
+<msg time="2026-03-23T22:20:28.913794" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2026-03-23T22:20:26.883272" elapsed="2.003087"/>
+</test>
+<test id="s1-t4" name="Staff Login" line="24">
+<kw name="Open Login Page" owner="keywords">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-03-23T22:20:28.919325" level="INFO">Switching browser to browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<msg time="2026-03-23T22:20:28.921825" level="INFO">Successfully changed active browser: browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<msg time="2026-03-23T22:20:28.921997" level="INFO">Reusing existing browser with id: browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<arg>chromium</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-03-23T22:20:28.918078" elapsed="0.003990"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-03-23T22:20:28.923792" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-03-23T22:20:28.928446" level="INFO">Successfully created context. </msg>
+<msg time="2026-03-23T22:20:28.928668" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-03-23T22:20:28.922290" elapsed="0.006491"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-23T22:20:29.282925" level="INFO">Successfully initialized new page object and opened url: http://localhost:3000/login</msg>
+<arg>http://localhost:3000/login</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-03-23T22:20:28.929271" elapsed="0.354254"/>
+</kw>
+<status status="PASS" start="2026-03-23T22:20:28.917573" elapsed="0.366198"/>
+</kw>
+<kw name="Login With Credentials" owner="keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-23T22:20:29.286343" level="INFO">Fills the text 'game@gmail.com' in the given field.</msg>
+<arg>[data-cy="email"]</arg>
+<arg>${email}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:29.285256" elapsed="0.100069"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-23T22:20:29.386536" level="INFO">Fills the text 'game123' in the given field.</msg>
+<arg>[data-cy="password"]</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:29.385573" elapsed="0.072880"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-23T22:20:29.459819" level="INFO">Clicks the element '[data-cy="login-btn"]'.</msg>
+<arg>[data-cy="login-btn"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:29.458766" elapsed="0.037362"/>
+</kw>
+<arg>game@gmail.com</arg>
+<arg>game123</arg>
+<status status="PASS" start="2026-03-23T22:20:29.284384" elapsed="0.211891"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-23T22:20:30.830047" level="INFO">Waited for Element with selector text=Dashboard at state visible</msg>
+<arg>text=Dashboard</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-23T22:20:29.496514" elapsed="1.334643"/>
+</kw>
+<msg time="2026-03-23T22:20:30.849166" level="INFO">Switching context to context=e948e957-1c23-4834-8487-50c0fb2860bf in CURRENT</msg>
+<msg time="2026-03-23T22:20:30.854266" level="INFO">Successfully changed active context: context=e948e957-1c23-4834-8487-50c0fb2860bf</msg>
+<msg time="2026-03-23T22:20:30.859735" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2026-03-23T22:20:28.914601" elapsed="1.916881"/>
+</test>
+<test id="s1-t5" name="Staff Cannot Access Dashboard" line="29">
+<kw name="Open Login Page" owner="keywords">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-03-23T22:20:30.864136" level="INFO">Switching browser to browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<msg time="2026-03-23T22:20:30.866040" level="INFO">Successfully changed active browser: browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<msg time="2026-03-23T22:20:30.866133" level="INFO">Reusing existing browser with id: browser=e340026d-58b7-447d-8c3c-9054e5e0dc42</msg>
+<arg>chromium</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-03-23T22:20:30.863510" elapsed="0.002678"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-03-23T22:20:30.868653" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-03-23T22:20:30.920545" level="INFO">Successfully created context. </msg>
+<msg time="2026-03-23T22:20:30.920674" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-03-23T22:20:30.866414" elapsed="0.054380"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-23T22:20:31.309700" level="INFO">Successfully initialized new page object and opened url: http://localhost:3000/login</msg>
+<arg>http://localhost:3000/login</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-03-23T22:20:30.921067" elapsed="0.388836"/>
+</kw>
+<status status="PASS" start="2026-03-23T22:20:30.863054" elapsed="0.446969"/>
+</kw>
+<kw name="Login With Credentials" owner="keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-23T22:20:31.311805" level="INFO">Fills the text 'game@gmail.com' in the given field.</msg>
+<arg>[data-cy="email"]</arg>
+<arg>${email}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:31.311073" elapsed="0.093036"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-23T22:20:31.405431" level="INFO">Fills the text 'game123' in the given field.</msg>
+<arg>[data-cy="password"]</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:31.404680" elapsed="0.074927"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-23T22:20:31.480522" level="INFO">Clicks the element '[data-cy="login-btn"]'.</msg>
+<arg>[data-cy="login-btn"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-23T22:20:31.479950" elapsed="0.049946"/>
+</kw>
+<arg>game@gmail.com</arg>
+<arg>game123</arg>
+<status status="PASS" start="2026-03-23T22:20:31.310278" elapsed="0.219756"/>
+</kw>
+<kw name="Go To" owner="Browser">
+<msg time="2026-03-23T22:20:31.676197" level="INFO">Successfully opened URL http://localhost:3000/dashboard</msg>
+<arg>http://localhost:3000/dashboard</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Navigates to the given ``url``.</doc>
+<status status="PASS" start="2026-03-23T22:20:31.530337" elapsed="0.146040"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-23T22:20:41.741259" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-2.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-2.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-23T22:20:41.741575" level="INFO">See also file:///Users/raisin/Desktop/robot-test/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-23T22:20:41.742025" level="FAIL">TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('text=POS') to be visible
+</msg>
+<arg>text=POS</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-23T22:20:31.676636" elapsed="10.067815">TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('text=POS') to be visible
+</status>
+</kw>
+<msg time="2026-03-23T22:20:41.758998" level="INFO">Switching context to context=35e42005-6ab8-4653-aa64-c3ad41a2378b in CURRENT</msg>
+<msg time="2026-03-23T22:20:41.765627" level="INFO">Successfully changed active context: context=35e42005-6ab8-4653-aa64-c3ad41a2378b</msg>
+<msg time="2026-03-23T22:20:41.772563" level="INFO">Successfully closed Context</msg>
+<status status="FAIL" start="2026-03-23T22:20:30.860406" elapsed="10.884658">TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('text=POS') to be visible
+</status>
+</test>
+<status status="FAIL" start="2026-03-23T22:20:09.649194" elapsed="32.124970"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login" id="s1" pass="3" fail="2" skip="0">Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
